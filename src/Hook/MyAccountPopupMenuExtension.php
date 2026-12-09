@@ -22,13 +22,13 @@ class MyAccountPopupMenuExtension implements iPopupMenuExtension
 	 * @param mixed $param Depends on $iMenuId, see the constants defined above
 	 * @return object[] An array of ApplicationPopupMenuItem or an empty array if no action is to be added to the menu
 	 */
-	public static function EnumItems($iMenuId, $param) {
+	public static function EnumItems($iMenuId, $param)
+	{
 		$aResult = [];
-		switch ($iMenuId) // type of menu in which to add menu items
-		{
+		switch ($iMenuId) { // type of menu in which to add menu items
 			/**
-			 * Insert an item into the User menu (upper right corner of the page)
-			 */
+				 * Insert an item into the User menu (upper right corner of the page)
+				 */
 			case iPopupMenuExtension::MENU_USER_ACTIONS:
 				$aResult[] = new URLPopupMenuItem(
 					'UI:MyAccount',
@@ -37,7 +37,7 @@ class MyAccountPopupMenuExtension implements iPopupMenuExtension
 					utils::GetAbsoluteUrlModulePage('combodo-my-account', 'index.php')
 				);
 				break;
-        }
-			return $aResult;
+		}
+		return $aResult;
 	}
 }

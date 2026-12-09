@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Localized data
  *
@@ -7,7 +8,7 @@
  * @author      Lars Kaltefleiter <lars.kaltefleiter@itomig.de>
  */
 
-Dict::Add('DE DE', 'German', 'Deutsch', array(
+Dict::Add('DE DE', 'German', 'Deutsch', [
 	'UI:MyAccount' => 'Mein Account',
 	'combodo-my-account/Operation:MainPage/Title' => 'Mein Account',
-));
+]);
